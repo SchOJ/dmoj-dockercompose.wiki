@@ -21,6 +21,9 @@ More complicated that `dmoj-judge` (but not so much).
 
 ---
 
+To use the schoj/site image seperately, see [Docker images](https://github.com/SchOJ/dmoj-dockercompose/wiki/Docker-images).
+
+---
 
 FAQ: **How to comment a line on `Dockerfile`?**
 

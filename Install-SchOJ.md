@@ -6,5 +6,11 @@
 5. Run `docker-compose build`.
 6. Run `docker-compose up -d`.
 7. Check everything is working fine.
+
+    You can stop the servers with `Ctrl-C` when:
+    * You can see the site page with the browser (like visiting http://127.0.0.1/)
+    * You see `WSGI app 0 (mountpoint='') ready in ...` in the log.
+    * You see `Authentication as "key" failed on: [site]:9999` in the log (This failure is normal. We need to configure the key on the site before the judge can connect to the site.)
+
 8. Modify the site settings ([tutorial](https://github.com/SchOJ/dmoj-dockercompose/wiki/Configure-dmoj-site), the part of "After the server is running").
 9. Add your questions, datas and enjoy.

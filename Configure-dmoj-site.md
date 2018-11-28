@@ -16,6 +16,11 @@ More complicated that `dmoj-judge` (but not so much).
 
 ## After the server is running
 
+### Changing the password of `admin`
+You can login with username `admin` and password `admin` as a superuser.
+
+**Remember** to change the password once you've logged in.
+
 ### Creating new administrators
 1. Run in your host machine `docker exec -it oj-site /bin/bash` to go into the site container.
 2. Run `python manage.py createsuperuser` and create a superuser.

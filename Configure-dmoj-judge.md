@@ -2,7 +2,7 @@ This is really easy.
 
 0. If you want a multi-lang version, `git checkout multilang`. Extra languages we have in `multilang`:
 
-    Java 11, Lua 5.3, Crystal, Scala 2.12.8, Rust, Haskell, Coffeescript
+    Java 11, Lua 5.3, Crystal, Scala 2.12.8, Rust, Haskell, Coffeescript, Julia 1.0.1
 
 1. Create a environment file, like:
 

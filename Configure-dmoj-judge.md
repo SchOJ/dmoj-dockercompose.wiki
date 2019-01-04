@@ -4,7 +4,10 @@ This is really easy.
 
     Java 11, Lua 5.3, Crystal, Scala 2.12.8, Rust, Haskell, Coffeescript, Julia 1.0.1
 
-1. Create a environment file, like:
+1. We have a mirror repository for [schoj/judge](https://github.com/SchOJ/judge/) (which would be needed in building `Dockerfile`). If you are not confident with your network, use that mirror:
+> https://git.dev.tencent.com/outloudvi/schoj-judge
+
+2. Create a environment file, like:
 
 ```
 JUDGE_NAME=(Your judger's name)

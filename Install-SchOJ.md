@@ -11,9 +11,7 @@ git submodule update --remote --recursive
 3. If you are downloading the zip, download [dmoj-judge](https://github.com/SchOJ/dmoj-judge/archive/master.zip) and [dmoj-site](https://github.com/SchOJ/dmoj-site/archive/master.zip), then extract them to `build/judge` and `build/site`. Make sure there is one `Dockerfile` each in `build/site/Dockerfile` and `build/judge/Dockerfile`.
 4. Decide what branch you want to use:
 
-    For `judge`, we support several basic languages. If you want some more languages, run `git checkout multilang` at `build/judge`. [Details](https://github.com/SchOJ/dmoj-judge/blob/multilang/Dockerfile)
-
-    For `site`, we use Python 2 version currently. If you want to use Python 3 version, run `git checkout py3` at `build/site`.
+    For `judge`, we support several basic languages. If you want some more languages, run `git checkout multilang` at `build/judge`. Notice that the `multilang` branch may be not up to date. [Details](https://github.com/SchOJ/dmoj-judge/blob/multilang/Dockerfile)
 
 5. Change the configurations of dmoj-judge ([tutorial](https://github.com/SchOJ/dmoj-dockercompose/wiki/Configure-dmoj-judge)) and dmoj-site ([tutorial](https://github.com/SchOJ/dmoj-dockercompose/wiki/Configure-dmoj-site), only the part of `Dockerfile` and `local_settings.py`).
 6. Run `docker-compose build`.

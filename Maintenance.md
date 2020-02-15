@@ -7,7 +7,7 @@ SchOJ 企划是一个基于 [DMOJ](https://github.com/dmoj/) 的 Docker Compose 
 
 ### 额外数据目录
 
-[`data/site`](https://github.com/SchOJ/dmoj-dockercompose/blob/master/docker-compose.yml#L18)：网站端源代码。**在更新 `site` 镜像后请清空或删除此文件夹。**首次运行网站端容器时，构建容器时的网站端源码会被复制至此，便于调试和后续维护。
+[`data/site`](https://github.com/SchOJ/dmoj-dockercompose/blob/master/docker-compose.yml#L18)：网站端源代码。**在更新 `site` 镜像后请清空或删除此文件夹。** 首次运行网站端容器时，构建容器时的网站端源码会被复制至此，便于调试和后续维护。
 
 `data/problems` （[1](https://github.com/SchOJ/dmoj-dockercompose/blob/master/docker-compose.yml#L19), [2](https://github.com/SchOJ/dmoj-dockercompose/blob/master/docker-compose.yml#L32)）：题目文件库。此目录由网站端和所有评测端共享。
 

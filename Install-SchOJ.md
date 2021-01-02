@@ -1,4 +1,4 @@
-0. Install Docker.
+0. Install Docker and docker-compose.
 1. Clone (or [download the zip](https://github.com/SchOJ/dmoj-dockercompose/archive/master.zip) of) this repository.
 2. If you are cloning, run:
 
